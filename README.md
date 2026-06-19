@@ -5,3 +5,4 @@ Tiny compose app made using constraint layout.
  - App adapts to different screen configurations.
  - Opposing constraints
  - Barrier for resizing 
+ - Resizable components
