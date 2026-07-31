@@ -1,5 +1,5 @@
-# ConstraintCustomLayout
-Tiny compose app made using constraint layout. 
+# Custom ConstraintCustomLayout Declarative
+Compose app implementing customly developed constraint layout from scratch. 
 
 ## Features
  - App adapts to different screen configurations.
